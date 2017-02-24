@@ -8,4 +8,4 @@ Indivisible Somerville's website is build with the open-source blogging engine G
 
 We host our production and staging site on Digital Ocean in Droplets. This is relatively cheap - certainly cheaper than paying for a Wordpress theme and hosting - and makes it easy to manage sites, make backups, and spin up new Droplets if something fails. 
 
-Since we are not making changes to the Ghost engine (yet), this repo contains just the theme. On our Droplet, we've set up a git repo at /var/www/ghost/content/themes. You can plug in the contents of this repo into a local or staging Ghost instance and it should update the appearance appropriately.
+Since we are not making changes to the Ghost engine (yet), this repo contains just the theme. On our staging droplet, we've set up a git repo at /var/www/ghost/content/themes. You can plug in the contents of this repo into a local or staging Ghost instance and it should update the appearance appropriately.
